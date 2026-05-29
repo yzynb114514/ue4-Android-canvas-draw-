@@ -24,3 +24,5 @@ This ensures the hook remains functional even when dynamic symbol lookup fails, 
 
 - Improve ESP accuracy (bone-based position, distance-based color, etc.)
 - Add more features (aimbot, memory editing) – *currently stripped as per the open‑source release philosophy.*
+
+  This template is suitable for most UE4Cs in many games. You just need to find postrender first, and your gui will come out soon. In short, it is not difficult to transplant it to other games. You have to package it yourself, that's all.
